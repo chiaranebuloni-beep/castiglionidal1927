@@ -75,6 +75,7 @@ body.menu-open .menu{transform:none}.menu a{font-size:20px;letter-spacing:.01em;
 :root{--logo:"Marcellus","Marcellus",Georgia,serif}
 .logo,.big,.slides .tt,.big-q,.cta h2,.nums b,.tl3 b{font-weight:400!important;letter-spacing:0!important}
 .logo{font-size:25px}
+body .stx{padding-bottom:70px!important}body .stx-tl{margin-bottom:44px!important}body .svb{padding-top:60px!important}
 body .hf.plain:not(.nof) .hf-t h1{font-size:clamp(56px,8vw,136px)!important;line-height:1!important}@media(max-width:700px){body .hf.plain:not(.nof) .hf-t h1{font-size:clamp(44px,13vw,70px)!important}}
 body .aw{align-items:center}body .aw .awl{display:flex;justify-content:flex-end}body .aw .awl img{width:110px;height:auto;mix-blend-mode:multiply}@media(max-width:900px){body .aw .awl{justify-content:flex-start;margin-top:12px}}
 body .qrr .qc-a{display:flex;flex-direction:column;align-items:flex-start}body .qrr .qc-a .qd{margin-bottom:36px}body .qrr .qc-a .btn{margin-top:auto}
@@ -109,19 +110,10 @@ body .hf.hfdark .kk{font-size:clamp(12px,1vw,15px)!important}
 body .hf.hfdark .hf-t p{font-size:clamp(17px,1.5vw,24px)!important;line-height:1.55!important;max-width:620px}
 @media(max-width:700px){body .hf.hfdark .hf-t{max-width:92vw!important}body .hf.hfdark h1{font-size:clamp(40px,12.5vw,64px)!important}}
 body .stx-big{font-size:clamp(110px,19.5vw,380px)!important;display:inline-block}
-body .stx-ph{width:min(660px,44vw)!important;overflow:hidden;clip-path:inset(0 100% 0 0);transition:clip-path 1.5s cubic-bezier(.7,0,.2,1)}
-body .stx.go .stx-ph{clip-path:inset(0 0 0 0)}
+body .stx-ph{width:min(660px,44vw)!important;overflow:hidden}
 body .stx-ph img{filter:grayscale(1) contrast(1.06) brightness(.98);transform:scale(1.18);transition:transform 2.6s cubic-bezier(.2,.6,.2,1),filter .8s}
-body .stx.go .stx-ph img{transform:scale(1)}
 body .stx-ph:hover img{transform:scale(1.04);filter:grayscale(.15) contrast(1.04)}
-body .stx .kk{opacity:0;transform:translateY(14px);transition:opacity .8s .1s,transform .8s .1s}body .stx.go .kk{opacity:1;transform:none}
-body .stx-tl{border-top:0!important;position:relative}
-body .stx-tl:before{content:"";position:absolute;top:0;left:0;height:1px;width:0;background:#8a6d3b;transition:width 1.8s cubic-bezier(.6,0,.2,1) .4s}body .stx.go .stx-tl:before{width:100%}
-body .stx-tl>div{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
-body .stx.go .stx-tl>div:nth-child(1){opacity:1;transform:none;transition-delay:.9s}body .stx.go .stx-tl>div:nth-child(2){opacity:1;transform:none;transition-delay:1.15s}body .stx.go .stx-tl>div:nth-child(3){opacity:1;transform:none;transition-delay:1.4s}
-body .stx>.lk{opacity:0;transition:opacity .8s 1.7s}body .stx.go>.lk{opacity:1}
 @media(max-width:900px){body .stx-ph{width:100%!important}}
-@media(prefers-reduced-motion:reduce){body .stx *{transition:none!important}body .stx-ph{clip-path:none}body .stx-tl>div,body .stx .kk,body .stx>.lk{opacity:1;transform:none}body .stx-tl:before{width:100%}}
 body .hf.hfdark{background:#000!important}body .hf.hfdark img{opacity:.58!important}
 body .pdm.big{position:relative!important;overflow:hidden}body .pdm.big img{position:absolute!important;inset:0;width:100%!important;height:100%!important;object-fit:contain!important}
 @media(min-width:1001px){body .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 36px;padding:0 max(var(--pad),8vw)}}
